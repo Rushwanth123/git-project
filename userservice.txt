@@ -1,5 +1,5 @@
 lets start
 hello everyone.this is bsr
-chnages1 in feature2
+changes1 in feature2
 changes2 in feature2
 changes3 in main
