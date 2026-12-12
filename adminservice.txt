@@ -1,1 +1,2 @@
 get admin data
+hello everyone this is admin
