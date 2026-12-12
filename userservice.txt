@@ -1,5 +1,12 @@
 get user data
 processing the data
 Working between branches and main
+<<<<<<< HEAD
 changing something
 do change for feature3 git rebase
+=======
+
+changing something
+
+feature3
+>>>>>>> feature3
