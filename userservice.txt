@@ -1,3 +1,4 @@
 lets start
 hello everyone.this is bsr
-chnages in feature2
+chnages1 in feature2
+chnages2 in feature2

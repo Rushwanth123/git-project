@@ -1,3 +1,4 @@
 get admin data
 hello everyone this is admin
-changes in feature2
+changes1 in feature2
+changes2 in feature2
